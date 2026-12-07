@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090909">
+<title>JOSE ONE V57</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#090909}
+#app{position:fixed;inset:0;background:#090909}
+#jose{display:block;width:100%;height:100%;border:0;background:#090909}
+</style>
+</head>
+<body>
+<div id="app"><iframe id="jose" title="JOSE ONE V57" src="./JOSE_ONE_V56.html"></iframe></div>
+<script>
+(function(){
+ const frame=document.getElementById('jose');
+ const correction = `
+ /* JOSE ONE V57 — distribución corregida sobre la V56 original */
+ html,body{margin:0!important;width:100%!important;min-height:100%!important}
+ #kitchenWorkspace{box-sizing:border-box!important;width:100%!important;max-width:none!important;
+  min-height:100dvh!important;height:auto!important;overflow:visible!important}
+ #kitchenWorkspace .jo56PanelNav{display:none!important}
+ #kitchenWorkspace .kwTop{display:flex!important;align-items:center!important;justify-content:space-between!important;
+  width:100%!important;min-width:0!important;flex-wrap:nowrap!important;gap:12px!important}
+ #kitchenWorkspace .kwGrid{display:grid!important;
+  grid-template-columns:minmax(190px,23%) minmax(0,1fr) minmax(210px,24%)!important;
+  grid-template-rows:minmax(560px,calc(100dvh - 190px))!important;
+  align-items:stretch!important;gap:10px!important;overflow:visible!important}
+ #kitchenWorkspace .kwPanel.left,#kitchenWorkspace .kwPanel.right{
+  display:block!important;visibility:visible!important;position:relative!important;inset:auto!important;
+  width:auto!important;min-width:0!important;max-height:calc(100dvh - 190px)!important;
+  overflow:auto!important;z-index:1!important;box-shadow:none!important}
+ #kitchenWorkspace .kwStage{display:flex!important;flex-direction:column!important;grid-column:2!important;
+  grid-row:1!important;min-width:0!important;width:100%!important;height:100%!important;min-height:560px!important}
+ #kitchenWorkspace #kwCanvas,#kitchenWorkspace #mini35{width:100%!important;max-width:100%!important}
+ #kitchenWorkspace .kwStageBar,#kitchenWorkspace .quick39{display:flex!important;flex-wrap:wrap!important;
+  align-items:center!important;overflow:visible!important}
+ #kitchenWorkspace .kwGallery{max-height:125px!important;overflow:auto!important}
+ #kitchenWorkspace .foot32{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}
+ #kitchenWorkspace .kwPanel input,#kitchenWorkspace .kwPanel select{max-width:100%!important;min-width:0!important}
+ @media(min-width:701px) and (max-width:1100px){
+  #kitchenWorkspace{padding:7px!important}
+  #kitchenWorkspace .kwGrid{grid-template-columns:minmax(165px,22%) minmax(0,1fr) minmax(180px,23%)!important;
+   grid-template-rows:minmax(520px,calc(100dvh - 175px))!important;gap:6px!important}
+  #kitchenWorkspace .kwPanel{padding:7px!important}
+  #kitchenWorkspace .kwStage{min-height:520px!important}
+  #kitchenWorkspace .kwTop{gap:5px!important}
+  #kitchenWorkspace .top32{display:flex!important;flex-wrap:wrap!important}
+ }
+ @media(max-width:700px){
+  #kitchenWorkspace{height:100dvh!important;min-height:100dvh!important;padding:5px!important;
+   display:grid!important;grid-template-columns:minmax(0,1fr)!important;
+   grid-template-rows:40px 48px minmax(0,1fr) 44px!important;gap:4px!important;overflow:hidden!important}
+  #kitchenWorkspace .jo56PanelNav{display:grid!important;grid-row:1!important;
+   grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:5px!important;min-height:38px!important;z-index:110!important}
+  #kitchenWorkspace .jo56PanelNav button{min-width:0!important;background:#242424!important;color:#f4e7c4!important;
+   border:1px solid #b18b43!important;border-radius:7px!important;padding:6px 2px!important;font-size:12px!important}
+  #kitchenWorkspace .kwTop{grid-row:2!important;height:48px!important;min-height:48px!important;margin:0!important;
+   padding:2px 5px!important;overflow:hidden!important}
+  #kitchenWorkspace .brand32{font-size:13px!important;gap:4px!important;white-space:nowrap!important}
+  #kitchenWorkspace .brand32>span{width:30px!important;height:30px!important;font-size:19px!important}
+  #kitchenWorkspace .brand32 small,#kitchenWorkspace .brand32 b{display:none!important}
+  #kitchenWorkspace .top32{flex:1 1 auto!important;min-width:0!important;overflow-x:auto!important;flex-wrap:nowrap!important}
+  #kitchenWorkspace .top32 button{font-size:10px!important;padding:4px 6px!important;min-height:30px!important;flex:none!important}
+  #kitchenWorkspace .top32 button:not(#save32):not(#full32){display:none!important}
+  #kitchenWorkspace .kwGrid{grid-row:3!important;grid-template-columns:minmax(0,1fr)!important;
+   grid-template-rows:minmax(0,1fr)!important;position:relative!important;min-height:0!important;
+   height:100%!important;overflow:hidden!important;gap:0!important}
+  #kitchenWorkspace .kwStage{grid-column:1!important;grid-row:1!important;min-height:0!important;
+   height:100%!important;width:100%!important}
+  #kitchenWorkspace .kwPanel.left,#kitchenWorkspace .kwPanel.right{display:none!important;visibility:visible!important;
+   position:absolute!important;top:0!important;bottom:0!important;z-index:120!important;
+   width:min(88vw,350px)!important;max-height:none!important;padding:10px!important;overflow:auto!important;
+   background:#151515!important;border:1px solid #b18b43!important;box-shadow:0 0 0 100vmax #0009!important}
+  #kitchenWorkspace.lib39 .kwPanel.left{display:block!important;left:0!important;right:auto!important}
+  #kitchenWorkspace.props39 .kwPanel.right{display:block!important;right:0!important;left:auto!important}
+  #kitchenWorkspace .kwStageBar,#kitchenWorkspace .quick39{flex-wrap:nowrap!important;overflow-x:auto!important;
+   min-height:34px!important;padding:4px!important;gap:4px!important}
+  #kitchenWorkspace .kwStageBar button,#kitchenWorkspace .quick39 button{flex:none!important;
+   font-size:11px!important;min-height:30px!important;padding:5px 7px!important}
+  #kitchenWorkspace #mini35{min-height:0!important;max-height:100%!important}
+  #kitchenWorkspace .kwGallery{max-height:70px!important;flex:none!important;overflow-x:auto!important}
+  #kitchenWorkspace .kwGalleryItems button{flex-basis:82px!important;min-height:56px!important}
+  #kitchenWorkspace .foot32{grid-row:4!important;min-height:44px!important;gap:3px!important}
+  #kitchenWorkspace .foot32 button{font-size:11px!important;padding:5px 2px!important;min-width:0!important}
+ }`;
+ function apply(){
+  try{
+   const doc=frame.contentDocument;
+   if(!doc || !doc.head) return;
+   if(doc.getElementById('jo57-correction')) return;
+   const style=doc.createElement('style');
+   style.id='jo57-correction';
+   style.textContent=correction;
+   doc.head.appendChild(style);
+  }catch(e){}
+ }
+ frame.addEventListener('load',apply);
+})();
+</script>
+</body>
+</html>
